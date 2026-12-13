@@ -1,0 +1,26 @@
+to test client.py
+
+from llm.client import LLMClient
+print(LLMClient().call("How are you?"))
+
+to test prompts.py
+from llm.prompts import generate_prompt
+
+print(generate_prompt('Send your OTP now'))
+
+
+
+
+
+after detector, builder, executer file
+from pipeline.scam_detector.detector import ScamDetector
+
+detector = ScamDetector()
+
+print(detector.detect('This is RBI. Your KYC is incomplete. Update at fakekyc.com.'))
+
+
+
+
+
+
